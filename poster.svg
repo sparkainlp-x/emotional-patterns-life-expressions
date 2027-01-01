@@ -1,0 +1,11 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000">
+<rect width="800" height="1000" fill="#0b1020"/>
+<text x="400" y="130" fill="#5aa2ff" font-size="54" text-anchor="middle" font-family="sans-serif">READ ACROSS FORMS</text>
+<text x="400" y="190" fill="#e8ecff" font-size="26" text-anchor="middle" font-family="sans-serif">shared examples · permission · identity separate</text>
+<g fill="#5aa2ff"><circle cx="150" cy="450" r="55"/><circle cx="400" cy="380" r="70"/><circle cx="650" cy="450" r="55"/><circle cx="400" cy="650" r="45"/></g>
+<g stroke="#9fd0ff" stroke-width="4"><line x1="205" y1="430" x2="330" y2="395"/><line x1="470" y1="395" x2="595" y2="430"/><line x1="400" y1="450" x2="400" y2="605"/></g>
+<text x="400" y="820" fill="#e8ecff" font-size="28" text-anchor="middle" font-family="sans-serif">Love is the answer. No one left behind.</text>
+<text x="400" y="880" fill="#9fb4e8" font-size="20" text-anchor="middle" font-family="sans-serif">Classical toy only · zero external replication · Fredericton</text>
+</svg>

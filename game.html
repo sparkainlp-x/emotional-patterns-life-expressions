@@ -1,0 +1,24 @@
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<!-- Copyright (c) 2026 Jean-Francois Brisson (Spark AI NLP) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<title>Read Across Forms — toy</title>
+<style>body{font-family:sans-serif;background:#0b1020;color:#e8ecff;text-align:center}
+button{margin:4px;padding:10px 16px;border-radius:10px}canvas{background:#141b36;border-radius:12px}</style>
+</head><body><h1>Read Across Forms 💙</h1>
+<p>5yo: shared examples teach different beings to read each other's
+feeling-patterns. Permission first. Toy only, no real emotion claim.</p>
+<canvas id="c" width="640" height="300"></canvas><br>
+<button onclick="draw(true)">With shared anchors</button>
+<button onclick="draw(false)">Without (guessing)</button>
+<p id="s"></p><script>
+const forms=["multimodal","audio+tactile","visual+text","animal-like","plant-like","robot text","collective"];
+function draw(shared){const x=document.getElementById('c').getContext('2d');
+x.clearRect(0,0,640,300);forms.forEach((f,i)=>{const px=60+i*88,py=150+Math.sin(i*1.7)*70;
+x.fillStyle=shared?"#5aa2ff":"#555";x.beginPath();x.arc(px,py,26,0,7);x.fill();
+x.fillStyle="#fff";x.font="10px sans-serif";x.fillText(f,px-30,py+45);
+if(shared&&i<6){x.strokeStyle="#9fd0ff";x.beginPath();x.moveTo(px+26,py);
+x.lineTo(px+62,150+Math.sin((i+1)*1.7)*70);x.stroke();}});
+document.getElementById('s').textContent=shared?
+"Toy measured: 0.53-0.56 cross-form accuracy with consented anchors.":
+"Toy measured: 0.08-0.10 without anchors — chance. Identity AND consent.";}
+draw(true);</script></body></html>

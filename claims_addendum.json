@@ -1,0 +1,34 @@
+{
+ "frozen": true,
+ "toy_only": true,
+ "zero_external_replication": true,
+ "scores": {
+  "base": [
+   "12/20",
+   "13/20"
+  ],
+  "repair": [
+   "12/20",
+   "11/20"
+  ]
+ },
+ "inv_quarantined": [
+  "C05",
+  "C16"
+ ],
+ "prereg_sha256": "7aa5a4de69233ea7c5740639a57e31957f6f14a167667be9377e19330d46be1b",
+ "sealed_seed_hash": "819d085a055ab8e72ed6250c8f37cd0b765984daa98e87382db9c349214d34ed",
+ "v2": {
+  "scores": {
+   "base": [
+    "13/20",
+    "16/20"
+   ],
+   "repair": [
+    "12/20",
+    "13/20"
+   ]
+  },
+  "prereg_sha256": "3a6e0143ce1dabf9eae8acb119df09be56ea44e81f411e4852b55ded1ff33241"
+ }
+}
