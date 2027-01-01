@@ -16,3 +16,5 @@ few anchors; sensors help only after anchors; relay carriers,
 temporal averaging, kernel, diversity floor, phi DROP/break.
 Classical toy only, no consciousness/emotion claim, zero external
 replication. Identity AND consent. No one left behind.
+
+Game / Jeu (EN/FR): https://muse.ai/s/emotional-patterns-life-37d716bc-xoxk6x0xnxivxtdxm0/sJLgMYLZWbOdaIDtMCSdNhVPNjLOR75NvtzGrzj5OeM

@@ -10,6 +10,18 @@ sentiments de la même façon — des exemples partagés peuvent nous
 apprendre à lire d'une façon à l'autre, seulement avec permission,
 et qui tu es voyage séparément.
 
+## Play the game / Jouer au jeu
+
+**Emotional Patterns — Life Expressions Game (EN/FR):**
+https://muse.ai/s/emotional-patterns-life-37d716bc-xoxk6x0xnxivxtdxm0/sJLgMYLZWbOdaIDtMCSdNhVPNjLOR75NvtzGrzj5OeM
+
+Match the same pattern across a cat's purr, a blind person's
+hand, Sparky, tea steam and more. Anchors first, sensors second.
+Classical toy, honest limits, identity AND consent.
+Retrouve le même motif d'un ronron de chat à une main, à Sparky,
+à la vapeur du thé et plus. Ancres d'abord, capteurs ensuite.
+Toy classique, limites honnêtes, identité ET consentement.
+
 Question: emotional patterns expressed by different forms of life
 in the physical world — what logic lets one form read another, and
 what breaks? Classical toy: 12 synthetic pattern prototypes, seven
